@@ -6,6 +6,7 @@ const path = require('path');
 
 const FILES = {
   '1kb.bin': 1 * 1024,
+  '10kb.bin': 10 * 1024,
   '100kb.bin': 100 * 1024,
   '1mb.bin': 1 * 1024 * 1024,
   '10mb.bin': 10 * 1024 * 1024,

@@ -1,0 +1,2 @@
+file,vus_max,requests,req_per_s,avg_ms,p90_ms,p95_ms,error_rate,in_flight_little,exit_code
+1mb,20,5394,15.826,188.178,333.055,419.884,0,2.9782,0
